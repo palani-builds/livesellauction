@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LiveAuction - Live Auction Portal</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Barlow+Condensed:wght@700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="sidebar" id="sidebar" aria-label="Main">
+  <div class="brand"><span class="dot"></span> LiveAuction</div>
+  <ul id="nav"></ul>
+</nav>
+<div class="main">
+  <header class="topbar">
+    <button id="menu" aria-label="Open menu"><i class="fa fa-bars"></i></button>
+    <h1 id="title">Dashboard</h1>
+    <button data-a="theme" aria-label="Toggle dark mode"><i class="fa fa-moon"></i></button>
+    <a href="#notifications" aria-label="Notifications"><i class="fa fa-bell"></i><b id="badge"></b></a>
+    <span id="who"></span>
+  </header>
+  <main id="view"></main>
+</div>
+<div id="toast" role="status"></div>
+<script src="script.js"></script>
+</body>
+</html>
